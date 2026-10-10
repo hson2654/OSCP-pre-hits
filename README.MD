@@ -455,3 +455,6 @@ use this exp to generate a jpg file, cp to the dir collected by script. and get 
 
 #### smarthire.htb
   Priv Es: python .pth file path injection;
+
+#### touch.htb
+  priv es: MySql UDF hijacking
