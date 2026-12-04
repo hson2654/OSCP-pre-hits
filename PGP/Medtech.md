@@ -568,3 +568,4 @@ root@lab-pwk2-student-challenge1-120-web01-241-065:/home/offsec#
 -  xp_cmdshell for MSSQL to RCE
 -  chisel dynamic port Fordw is not reliable, use inner Win port scan
 -  winPeas no color
+-  switch shell to interactive shell - ConPttyshell
