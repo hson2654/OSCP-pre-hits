@@ -458,3 +458,6 @@ use this exp to generate a jpg file, cp to the dir collected by script. and get 
 
 #### touch.htb
   priv es: MySql UDF hijacking
+
+#### Medtech lab
+  interactive shell of WIn conpttyshell; winpeas without color; MSSQL RCE tool  xp_cmdshell
